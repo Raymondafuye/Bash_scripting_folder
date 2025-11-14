@@ -1,0 +1,11 @@
+checking if .venv exist in the envirnment
+Creating a new virtual environment
+ Successfully created the new virtual environment
+ Activating the new .venv envirment
+Fri Nov 14 21:06:35 WAT 2025 upgrading the pip to the latest version
+ Successfully upgraded the new virtual environment
+ Installing some packages in the envirment
+checking if .gitignore file exist in the envirnment
+Creating the .gitignore file in the virtual environment 
+ Successfully created the .gitignore file in the virtual environment
+ Putting some files into .gitignore file
